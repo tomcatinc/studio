@@ -1,5 +1,12 @@
-<svg width="40" height="40" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M4 28V8.7087C4 8.0826 4.35499 7.49521 4.92901 7.14934L15.071 1.14934C15.6322 0.811581 16.3678 0.811581 16.929 1.14934L27.071 7.14934C27.645 7.49521 28 8.0826 28 8.7087V28H4Z" fill="hsl(var(--primary))"/>
-<path d="M12 28V16H20V28H12Z" fill="hsl(var(--background))"/>
-<rect x="22" y="12" width="4" height="4" fill="hsl(var(--accent))"/>
+<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:hsl(206, 41%, 27%);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:hsl(16, 70%, 62%);stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="20" fill="url(#grad1)" />
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-size="60" font-weight="bold" fill="white">
+    RG
+  </text>
 </svg>

@@ -4,8 +4,8 @@ import { AppLayout } from '@/components/app-layout';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'ConstructBook',
-  description: 'Construction Management Simplified',
+  title: 'RG Construction',
+  description: 'Building Your Vision, Brick by Brick',
 };
 
 export default function RootLayout({

@@ -14,7 +14,6 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
-import { SidebarTrigger } from './ui/sidebar';
 
 type HeaderProps = {
   title: string;
@@ -23,10 +22,7 @@ type HeaderProps = {
 
 export function Header({ title, action }: HeaderProps) {
   return (
-    <header className="flex h-14 items-center gap-4">
-      <div className="flex items-center gap-2 md:hidden">
-        <SidebarTrigger />
-      </div>
+    <header className="flex h-14 items-center gap-4 border-b bg-background px-6">
       <h1 className="flex-1 text-2xl font-bold tracking-tight font-headline">
         {title}
       </h1>

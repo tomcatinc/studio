@@ -1,4 +1,3 @@
-import { Header } from '@/components/header';
 import { ServiceCard } from '@/components/services/service-card';
 import { services } from '@/lib/data';
 import type { ImagePlaceholder } from '@/lib/placeholder-images';
@@ -11,9 +10,14 @@ export default function BookingPage() {
   }, {} as Record<string, ImagePlaceholder>);
 
   return (
-    <div className="flex flex-1 flex-col gap-4 p-4 md:gap-8 md:p-6">
-      <Header title="Book Our Services" />
-      <main className="grid flex-1 gap-4 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+    <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
+      <div className="text-center mb-12">
+        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Book Our Services</h1>
+        <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+          Choose from our range of expert construction services to get your project started.
+        </p>
+      </div>
+      <main className="grid flex-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
         {services.map((service) => (
           <ServiceCard
             key={service.id}

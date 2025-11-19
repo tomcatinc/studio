@@ -1,18 +1,17 @@
-import { Header } from '@/components/header';
+
+import { ProjectsTable } from "@/components/dashboard/projects-table";
 
 export default function ProjectsPage() {
   return (
-    <div className="flex flex-1 flex-col gap-4 p-4 md:gap-8 md:p-6">
-      <Header title="Projects" />
-      <main className="flex flex-1 items-center justify-center rounded-lg border border-dashed shadow-sm">
-        <div className="flex flex-col items-center gap-1 text-center">
-          <h3 className="text-2xl font-bold tracking-tight">
-            Project Management
-          </h3>
-          <p className="text-sm text-muted-foreground">
-            All your projects will be listed and managed here.
-          </p>
-        </div>
+    <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
+       <div className="text-center mb-12">
+        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Our Projects</h1>
+        <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+          An overview of all ongoing and upcoming projects.
+        </p>
+      </div>
+      <main className="flex flex-1 flex-col gap-8 rounded-lg border bg-card p-8 shadow-sm">
+        <ProjectsTable />
       </main>
     </div>
   );
