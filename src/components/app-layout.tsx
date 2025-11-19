@@ -8,6 +8,9 @@ import {
   CalendarCheck,
   Info,
   Menu,
+  Home,
+  Users,
+  Briefcase,
 } from 'lucide-react';
 import Image from 'next/image';
 
@@ -25,11 +28,11 @@ import {
 } from '@/components/ui/sheet';
 
 const navItems = [
-  { href: '/', label: 'Home' },
+  { href: '/', label: 'Home', icon: Home },
   { href: '/about', label: 'About Us', icon: Info },
   { href: '/booking', label: 'Book Now', icon: CalendarCheck },
-  { href: '/projects', label: 'Projects' },
-  { href: '/team', label: 'Team' },
+  { href: '/projects', label: 'Projects', icon: Briefcase },
+  { href: '/team', label: 'Team', icon: Users },
   { href: '/clients', label: 'Clients', icon: Building },
 ];
 
@@ -57,12 +60,13 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
             <Link
               key={item.href}
               href={item.href}
-              className={`transition-colors hover:text-foreground ${
+              className={`transition-colors hover:text-foreground flex items-center gap-2 ${
                 pathname === item.href
                   ? 'text-foreground'
                   : 'text-muted-foreground'
               }`}
             >
+              {item.icon && <item.icon className="h-4 w-4" />}
               {item.label}
             </Link>
           ))}
@@ -98,12 +102,13 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
                   key={item.href}
                   href={item.href}
                   onClick={() => setOpen(false)}
-                  className={`transition-colors hover:text-foreground ${
+                  className={`transition-colors hover:text-foreground flex items-center gap-2 ${
                     pathname === item.href
                       ? 'text-foreground'
                       : 'text-muted-foreground'
                   }`}
                 >
+                  {item.icon && <item.icon className="h-5 w-5" />}
                   {item.label}
                 </Link>
               ))}

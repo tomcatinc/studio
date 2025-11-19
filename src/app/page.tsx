@@ -19,7 +19,7 @@ const values = [
       'We respect our clients` time, ensuring all projects are completed on schedule without compromising on quality. Your deadlines are our deadlines.',
   },
   {
-    icon: <Users className="h-10 w-10 text-primary" />,
+    icon: <Users className="h-10 w-10 text_primary" />,
     title: 'Good Customer Relations',
     description:
       'We believe in building lasting relationships through open communication, transparency, and a collaborative approach from start to finish.',
@@ -53,20 +53,12 @@ const projects = [
 export default function HomePage() {
   return (
     <div className="flex flex-1 flex-col">
-      <header className="relative flex h-screen w-full flex-col items-center justify-center bg-background text-center">
-        <div className="absolute inset-0 bg-black/50" />
-        <Image
-          src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb25zdHJ1Y3Rpb258ZW58MHx8fHwxNzYzNTM1MDEzfDA&ixlib=rb-4.1.0&q=80&w=1080"
-          alt="Construction site background"
-          fill
-          className="-z-10 object-cover"
-          data-ai-hint="construction site"
-        />
+      <header className="relative flex h-screen w-full flex-col items-center justify-center bg-white text-center">
         <div className="z-10 max-w-4xl space-y-6 px-4">
-          <h1 className="text-5xl font-bold tracking-tight text-primary-foreground md:text-7xl">
+          <h1 className="text-6xl font-bold tracking-tight text-primary md:text-8xl">
             RG Construction
           </h1>
-          <p className="text-lg text-primary-foreground/90 md:text-xl">
+          <p className="text-lg text-muted-foreground md:text-xl">
             Building Your Vision, Brick by Brick
           </p>
           <Button asChild size="lg">
