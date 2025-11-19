@@ -1,0 +1,5 @@
+<svg width="40" height="40" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 28V8.7087C4 8.0826 4.35499 7.49521 4.92901 7.14934L15.071 1.14934C15.6322 0.811581 16.3678 0.811581 16.929 1.14934L27.071 7.14934C27.645 7.49521 28 8.0826 28 8.7087V28H4Z" fill="hsl(var(--primary))"/>
+<path d="M12 28V16H20V28H12Z" fill="hsl(var(--background))"/>
+<rect x="22" y="12" width="4" height="4" fill="hsl(var(--accent))"/>
+</svg>

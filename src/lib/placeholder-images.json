@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "img-contracting",
+      "description": "A construction manager reviewing blueprints at a busy construction site.",
+      "imageUrl": "https://images.unsplash.com/photo-1599995903128-531fc7fb694b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb25zdHJ1Y3Rpb24lMjBzaXRlfGVufDB8fHx8MTc2MzUyNzk5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "construction site"
+    },
+    {
+      "id": "img-mep",
+      "description": "Complex network of pipes and ducts in a building's mechanical room.",
+      "imageUrl": "https://images.unsplash.com/photo-1513828646384-e4d8ec30d2bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxpbmR1c3RyaWFsJTIwcGlwZXN8ZW58MHx8fHwxNzYzNDgyNjU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "industrial pipes"
+    },
+    {
+      "id": "img-concrete",
+      "description": "Workers pouring and smoothing concrete for a new building foundation.",
+      "imageUrl": "https://images.unsplash.com/photo-1669170930713-f7c778496177?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3VyaW5nJTIwY29uY3JldGV8ZW58MHx8fHwxNzYzNTM1MDEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pouring concrete"
+    },
+    {
+      "id": "img-interior",
+      "description": "A modern and sleek office interior during the final stages of fit-out.",
+      "imageUrl": "https://images.unsplash.com/photo-1525896544042-354764aa27e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9kZXJuJTIwb2ZmaWNlfGVufDB8fHx8MTc2MzQ1OTg1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern office"
+    },
+    {
+      "id": "img-steel",
+      "description": "Cranes erecting a large steel frame for a new high-rise building.",
+      "imageUrl": "https://images.unsplash.com/photo-1548513911-163fbb0d1e23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdGVlbCUyMGZyYW1lfGVufDB8fHx8MTc2MzUzNTAxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "steel frame"
+    },
+    {
+      "id": "img-siteprep",
+      "description": "An excavator and a bulldozer working on grading a large construction site.",
+      "imageUrl": "https://images.unsplash.com/photo-1684065749640-6b855a5953a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb25zdHJ1Y3Rpb24lMjBleGNhdmF0b3J8ZW58MHx8fHwxNzYzNTM1MDEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "construction excavator"
+    }
+  ]
 }
