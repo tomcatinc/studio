@@ -1,30 +1,20 @@
-import { ServiceCard } from '@/components/services/service-card';
-import { services } from '@/lib/data';
-import type { ImagePlaceholder } from '@/lib/placeholder-images';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+
+import { ResourceAllocator } from "@/components/dashboard/resource-allocator";
 
 export default function BookingPage() {
-  const imageMap = PlaceHolderImages.reduce((acc, img) => {
-    acc[img.id] = img;
-    return acc;
-  }, {} as Record<string, ImagePlaceholder>);
-
   return (
-    <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
-      <div className="text-center mb-12">
-        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Book Our Services</h1>
-        <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          Choose from our range of expert construction services to get your project started.
+    <div className="container mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
+      <div className="mb-12 text-center">
+        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
+          AI-Powered Resource Allocation
+        </h1>
+        <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
+          Efficiently plan and allocate resources for your construction
+          projects using our intelligent tool.
         </p>
       </div>
-      <main className="grid flex-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-        {services.map((service) => (
-          <ServiceCard
-            key={service.id}
-            service={service}
-            image={imageMap[service.imageId]}
-          />
-        ))}
+      <main className="flex-1">
+        <ResourceAllocator />
       </main>
     </div>
   );
