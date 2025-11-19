@@ -19,7 +19,7 @@ const values = [
       'We respect our clients` time, ensuring all projects are completed on schedule without compromising on quality. Your deadlines are our deadlines.',
   },
   {
-    icon: <Users className="h-10 w-10 text_primary" />,
+    icon: <Users className="h-10 w-10 text-primary" />,
     title: 'Good Customer Relations',
     description:
       'We believe in building lasting relationships through open communication, transparency, and a collaborative approach from start to finish.',
