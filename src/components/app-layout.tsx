@@ -11,6 +11,7 @@ import {
   Home,
   Users,
   Briefcase,
+  Wrench,
 } from 'lucide-react';
 import Image from 'next/image';
 
@@ -34,6 +35,7 @@ const navItems = [
   { href: '/projects', label: 'Projects', icon: Briefcase },
   { href: '/team', label: 'Team', icon: Users },
   { href: '/clients', label: 'Clients', icon: Building },
+  { href: '/resource-management', label: 'Resource Management', icon: Wrench },
 ];
 
 export function AppLayout({ children }: { children: React.ReactNode }) {
