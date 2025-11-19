@@ -10,6 +10,8 @@ import {
   Settings,
   Users,
   Wrench,
+  Info,
+  CalendarCheck,
 } from 'lucide-react';
 import Image from 'next/image';
 
@@ -24,21 +26,12 @@ import {
   SidebarInset,
   SidebarFooter,
 } from '@/components/ui/sidebar';
-import { Avatar, AvatarFallback, AvatarImage } from './ui/avatar';
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuLabel,
-  DropdownMenuSeparator,
-  DropdownMenuTrigger,
-} from './ui/dropdown-menu';
-import { Button } from './ui/button';
 
 const navItems = [
   { href: '/', label: 'Dashboard', icon: LayoutGrid },
+  { href: '/about', label: 'About Us', icon: Info },
+  { href: '/booking', label: 'Book Now', icon: CalendarCheck },
   { href: '/projects', label: 'Projects', icon: ClipboardList },
-  { href: '/services', label: 'Services', icon: Wrench },
   { href: '/team', label: 'Team', icon: Users },
   { href: '/clients', label: 'Clients', icon: Building },
 ];
