@@ -10,6 +10,7 @@ import {
 } from '@/components/ui/card';
 import type { Service } from '@/lib/data';
 import type { ImagePlaceholder } from '@/lib/placeholder-images';
+import Link from 'next/link';
 
 type ServiceCardProps = {
   service: Service;
@@ -34,17 +35,19 @@ export function ServiceCard({ service, image }: ServiceCardProps) {
           )}
         </div>
       </CardHeader>
-      <CardContent className="flex-1 p-4">
-        <CardTitle className="mb-2 text-xl font-headline">
+      <CardContent className="flex-1 p-6">
+        <CardTitle className="mb-2 text-xl font-semibold">
           {service.name}
         </CardTitle>
         <CardDescription>{service.description}</CardDescription>
       </CardContent>
-      <CardFooter className="flex items-center justify-between p-4 pt-0">
+      <CardFooter className="flex items-center justify-between p-6 pt-0">
         <div className="text-lg font-semibold">
           ~ ${service.estimatedCost.toLocaleString()}
         </div>
-        <Button>Book Now</Button>
+        <Button asChild>
+          <Link href="/booking">Book Now</Link>
+        </Button>
       </CardFooter>
     </Card>
   );

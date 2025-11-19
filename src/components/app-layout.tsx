@@ -12,6 +12,7 @@ import {
   Users,
   Briefcase,
   Wrench,
+  Hammer,
 } from 'lucide-react';
 import Image from 'next/image';
 
@@ -31,6 +32,7 @@ import {
 const navItems = [
   { href: '/', label: 'Home', icon: Home },
   { href: '/about', label: 'About Us', icon: Info },
+  { href: '/services', label: 'Services', icon: Hammer },
   { href: '/booking', label: 'Book Now', icon: CalendarCheck },
   { href: '/projects', label: 'Projects', icon: Briefcase },
   { href: '/team', label: 'Team', icon: Users },
